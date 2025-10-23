@@ -1,0 +1,52 @@
+# Node modules
+node_modules/
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# Native
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# Metro
+.metro-health-check*
+
+# Debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# MacOS
+.DS_Store
+
+# Environment variables (for security)
+.env
+.env.local
+.env.*.local
+
+# Editor directories
+.vscode/
+.idea/
+
+# Testing
+coverage/
+
+# Temporary files
+*.log
+*.cache
+*.tmp
+*.temp
+
+# Build artifacts
+*.apk
+*.aab
+*.ipa
+build/
+

@@ -1,6 +1,7 @@
 import { GoogleGenerativeAI } from '@google/generative-ai';
 import { GEMINI_API_KEY } from '../config';
-import * as FileSystem from 'expo-file-system';
+// Use legacy FileSystem API for compatibility with Expo SDK 54
+import * as FileSystem from 'expo-file-system/legacy';
 
 // Initialize Gemini AI
 const initializeGemini = () => {

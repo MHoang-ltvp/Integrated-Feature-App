@@ -24,8 +24,9 @@ export const generateImageDescription = async (imageUri) => {
         const model = genAI.getGenerativeModel({ model: 'gemini-1.5-flash' });
 
         // Read the image file as base64
+        // Use string literal instead of EncodingType enum for better compatibility
         const imageBase64 = await FileSystem.readAsStringAsync(imageUri, {
-            encoding: FileSystem.EncodingType.Base64,
+            encoding: 'base64',
         });
 
         // Create the image part for the API
